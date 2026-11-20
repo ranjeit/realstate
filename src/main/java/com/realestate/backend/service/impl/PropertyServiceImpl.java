@@ -1,5 +1,4 @@
 package com.realestate.backend.service.impl;
-
 import com.realestate.backend.dto.PropertyRequestDTO;
 import com.realestate.backend.dto.PropertyResponseDTO;
 import com.realestate.backend.entity.Property;
@@ -8,7 +7,6 @@ import com.realestate.backend.mapper.PropertyMapper;
 import com.realestate.backend.repository.IPropertyRepository;
 import jakarta.transaction.Transactional;
 import org.springframework.stereotype.Service;
-
 import java.util.List;
 
 @Service

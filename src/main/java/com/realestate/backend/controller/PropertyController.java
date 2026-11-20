@@ -1,14 +1,11 @@
 package com.realestate.backend.controller;
-
 import com.realestate.backend.dto.PropertyRequestDTO;
 import com.realestate.backend.dto.PropertyResponseDTO;
 import com.realestate.backend.service.impl.PropertyServiceImpl;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
-
 import java.util.List;
-
 @RestController
 @RequestMapping("api/properties")
 public class PropertyController {
